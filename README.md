@@ -33,7 +33,7 @@ currently Built:
 interests:
   - Linux internals
   - Offensive security tooling
-  - DevSecOps pipelines
+  - DevOps pipelines
 ```
 
 ---
@@ -61,7 +61,6 @@ interests:
 
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 </div>
